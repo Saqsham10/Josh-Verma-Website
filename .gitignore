@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+
+# Original photos in project root (site uses optimized copies in assets/)
+/*.jpeg
+/*.jpg
+/*.png
+!assets/**
